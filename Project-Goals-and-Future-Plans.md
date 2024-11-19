@@ -1,5 +1,3 @@
-# Project Goals and Future Plans
-
 ## Project Goals
 Visual Studio Code aims to be a lightweight yet powerful code editor for developers working in a variety of languages.
 
