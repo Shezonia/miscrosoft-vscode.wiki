@@ -15,3 +15,5 @@
 ### Linux
 1. Download the `.deb` or `.rpm` package from [Visual Studio Code's website](https://code.visualstudio.com/).
 2. Install using your package manager.
+
+![2](https://github.com/user-attachments/assets/5d89b324-2407-429e-940e-ddd2ee6ee2b3)
