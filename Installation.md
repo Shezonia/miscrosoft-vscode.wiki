@@ -1,5 +1,3 @@
-# Installation
-
 ## Prerequisites
 - **Operating Systems**: Windows 10+, macOS, or Linux (64-bit)
 - **Requirements**: At least 1 GB of RAM, 100 MB of free disk space
